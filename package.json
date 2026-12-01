@@ -84,7 +84,7 @@
     "@github/copilot-sdk": {
       "zod": "^4.6.7"
     },
-    "minimatch": "^11.0.3"
+    "minimatch": "^11.0.10"
   },
   "allowScripts": {
     "fsevents": false
